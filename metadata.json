@@ -1,0 +1,6 @@
+{
+  "name": "LearnLoop AI",
+  "description": "Personal growth & awareness tracker berbasis AI dengan misi mikro 2-10 menit dan catatan Markdown kompatibel Obsidian. Kamu bisa meminjam pengetahuan dari orang mati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
